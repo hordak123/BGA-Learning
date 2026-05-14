@@ -135,6 +135,24 @@ export class Game {
       );
     }
 
+    //Day 4: Test game piece
+    console.log("Day 4 test pieces:", gamedatas.test_pieces);
+
+    gamedatas.test_pieces.forEach((piece) => {
+      const slot = document.getElementById(`slot_${piece.location_arg}`);
+
+      if (slot) {
+        slot.insertAdjacentHTML(
+          "beforeend",
+          `
+          <div id="piece_${piece.id}" class="test-piece test-piece-${piece.type}">
+          ${piece.type}
+          </div>
+          `,
+        );
+      }
+    });
+
     // Setting up player boards
     Object.values(gamedatas.players).forEach((player) => {
       // example of setting up players boards

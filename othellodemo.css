@@ -90,3 +90,33 @@
     align-items: center;
     justify-content: center;
 }
+
+.test-piece {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    background: #eee;
+    border: 2px solid #555;
+}
+
+.test-piece-red {
+    border-color: #c0392b;
+}
+
+.test-piece-blue {
+    border-color: #2980b9;
+}
+
+.test-piece-green {
+    border-color: #27ae60;
+}
+
+.test-piece-yellow {
+    border-color: #f1c40f;
+}
